@@ -7,13 +7,13 @@
 ## Findings
 
 - High (1)
-  - 
+  - [`End` has no ordering guards between settlement phases, so any caller can modify state before settlement is correctly complete](https://hackenproof.com/reports/RAINUSDR-1825)
 
 - Medium (1)
-  - 
+  - [DutchAuction is not frozen by `End.cage()`, so auction state can change before `End.skip` reaches `yank`](https://hackenproof.com/reports/RAINUSDR-1688)
  
 - Low (1)
-  - 
+  - [Governor Pause Does Not Cover `CollateralAdapter.exit`, Allowing Direct USDR Minting During an Emergency Pause](https://hackenproof.com/reports/RAINUSDR-1628)
 
 ## Links
 
